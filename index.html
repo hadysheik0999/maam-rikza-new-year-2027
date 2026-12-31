@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Ma'am Rikza ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,sans-serif;color:white;background:#100d24;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at 15% 15%,#78265c,transparent 40%),radial-gradient(circle at 85% 85%,#244b86,transparent 40%),linear-gradient(135deg,#100d24,#251139)}
+#stars{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.star{position:absolute;background:white;border-radius:50%;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{to{opacity:.15;transform:scale(.3)}}
+.page{display:none;min-height:100vh;padding:35px 20px 85px;align-items:center;justify-content:center;flex-direction:column;text-align:center;gap:20px}
+.page.active{display:flex;animation:enter .8s}
+@keyframes enter{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+h1,h2{font-family:'Playfair Display',serif}
+h1{font-size:clamp(38px,10vw,65px);line-height:1.2}
+h2{font-size:clamp(29px,7vw,43px)}
+p{font-size:14px;line-height:1.9;color:#f4eafa}
+.gold{color:#ffdc9d}.pink{color:#ffa8d2}
+.glow{text-shadow:0 0 15px #ff8cce,0 0 40px #a34bff}
+.emoji{font-size:65px;animation:bounce 2s infinite}
+@keyframes bounce{50%{transform:translateY(-12px) rotate(7deg)}}
+.card{width:100%;max-width:550px;background:#ffffff12;border:1px solid #ffffff35;border-radius:25px;padding:26px 22px;backdrop-filter:blur(15px);box-shadow:0 10px 40px #0004}
+.btn{padding:13px 24px;border:1px solid #ffc2df;border-radius:40px;background:linear-gradient(135deg,#a34486,#6244a3);color:white;font-family:inherit;cursor:pointer;margin:5px;box-shadow:0 0 20px #d35aab55;transition:.3s}
+.btn:hover{transform:scale(1.08)}
+.envelope{width:220px;height:145px;background:#d77ca9;position:relative;margin:35px auto;border-radius:8px;cursor:pointer;box-shadow:0 0 35px #ff92c9}
+.envelope:before{content:"";position:absolute;top:0;border-left:110px solid transparent;border-right:110px solid transparent;border-top:85px solid #fbd1e2;z-index:2}
+.envelope:after{content:"❤️";position:absolute;top:50px;left:90px;font-size:38px;z-index:3}
+.letter{position:absolute;background:white;color:#853d69;width:175px;height:110px;left:22px;top:15px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:bold;transition:1s}
+.envelope.open .letter{transform:translateY(-110px)}
+.memory{margin:13px 0;padding:18px;background:#ffffff13;border:1px solid #ffffff25;border-radius:18px;text-align:left;animation:enter 1s}
+.memory h3{color:#ffdc9d;margin-bottom:8px}
+.nav{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);z-index:10;background:#211733ed;border:1px solid #ffffff40;border-radius:30px;padding:9px 13px;display:flex;gap:13px;align-items:center;white-space:nowrap}
+.nav button{background:none;color:white;border:0;font-size:12px}
+.nav span{font-size:11px}
+.floating{position:fixed;bottom:-30px;pointer-events:none;animation:floatup linear forwards;z-index:3}
+@keyframes floatup{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.firework{position:fixed;width:5px;height:5px;border-radius:50%;background:#ffd58b;box-shadow:0 0 12px 3px #ff9bd3;animation:explode 1.5s forwards;pointer-events:none;z-index:20}
+@keyframes explode{to{transform:translate(var(--x),var(--y)) scale(.1);opacity:0}}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div id="stars"></div>
+
+<section class="page active" id="p1">
+<div class="emoji">✨🎆✨</div>
+<p class="gold">A SPECIAL NEW YEAR SURPRISE</p>
+<h1 class="glow">For Ma'am<br><span class="pink">Rikza ❤️</span></h1>
+<p>A little website, a lot of respect,<br>and countless beautiful memories.</p>
+<button class="btn" onclick="go(2)">Open Your Surprise 💌</button>
+</section>
+
+<section class="page" id="p2">
+<p class="gold">SOMETHING SPECIAL FOR YOU</p>
+<h2>A Little Envelope 💌</h2>
+<p>Ma'am, there's a special message waiting inside...</p>
+<div class="envelope" id="env" onclick="openLetter()"><div class="letter">For the best teacher ❤️</div></div>
+<p id="envelopeText">Tap the envelope!</p>
+<button class="btn" onclick="go(3)">Continue ✨</button>
+</section>
+
+<section class="page" id="p3">
+<div class="emoji">👩‍🏫🌷</div>
+<h2>To The Best Ma'am</h2>
+<div class="card">
+<p>Ma'am Rikza, honestly, you are one of the best teachers I have ever had.</p><br>
+<p>Even though you didn't have any particular subject to teach us, whenever you came into our class, the lecture somehow became special.</p><br>
+<p>Your presence made an ordinary classroom feel like a place full of happiness and memories.</p><br>
+<p class="gold">Some teachers don't need a subject to make an impression. ❤️</p>
+</div>
+<button class="btn" onclick="go(4)">Our Memories →</button>
+</section>
+
+<section class="page" id="p4">
+<p class="gold">A FEW MEMORIES I TREASURE</p>
+<h2>Classroom Diaries 📖</h2>
+<div class="card">
+<div class="memory"><h3>01. Your Favourite Student 😂❤️</h3><p>The way you used to call me your favourite student. Ma'am, those little words made me so happy!</p></div>
+<div class="memory"><h3>02. The Name List 😂</h3><p>Your surprise visits to our class and writing down the names of children making noise. Those moments were unforgettable!</p></div>
+<div class="memory"><h3>03. Your Special Replies 📱</h3><p>You always replied to my reels and never made me feel like I was disturbing you. Those little interactions meant a lot.</p></div>
+<div class="memory"><h3>04. Never Angry ❤️</h3><p>Even when I bothered you, you always responded with patience. I genuinely admire that about you.</p></div>
+</div>
+<button class="btn" onclick="go(5)">Something Special →</button>
+</section>
+
+<section class="page" id="p5">
+<div class="emoji">🥹❤️</div>
+<h2>You're Truly Special</h2>
+<div class="card">
+<p>Ma'am, I don't know if you realise this, but your kindness has left a beautiful impression on me.</p><br>
+<p>You never needed to teach me a particular subject to become one of my favourite teachers.</p><br>
+<h3 class="gold">A little poetry for you ✨</h3><br>
+<p style="font-family:'Playfair Display';font-size:18px">
+Kuch log kitaabon ka sabaq nahi ban jaate,<br>
+Woh dil ki yaadon mein jagah bana jaate hain.<br>
+Na roz mulaqat, na har din guftagu,<br>
+Phir bhi kuch teachers hamesha yaad aate hain. ❤️
+</p>
+</div>
+<button class="btn" onclick="go(6)">New Year Wishes →</button>
+</section>
+
+<section class="page" id="p6">
+<div class="emoji">🌙✨🌸</div>
+<p class="gold">A PRAYER FOR YOUR NEW YEAR</p>
+<h2>May 2027 Be Beautiful</h2>
+<div class="card">
+<p>Dear Ma'am, may Allah bless you with endless happiness, good health, peace and success.</p><br>
+<p>May every day bring you a new reason to smile. May all your worries become easier and may all your beautiful dreams come true.</p><br>
+<p>May you always be surrounded by people who respect you, appreciate you and value your kindness.</p><br>
+<h3 class="gold">Ameen Sum Ameen 🤲❤️</h3>
+</div>
+<button class="btn" onclick="go(7)">Let's Celebrate! 🎉</button>
+</section>
+
+<section class="page" id="p7">
+<p class="gold">3... 2... 1...</p>
+<div class="emoji" style="font-size:100px">🎆</div>
+<h1 class="glow">HAPPY NEW<br><span class="gold">YEAR 2027!</span></h1>
+<p>To the wonderful Ma'am Rikza ❤️</p>
+<div class="emoji">🎉🥳🎊</div>
+<button class="btn" onclick="celebrate()">Launch Fireworks 🎆</button>
+<button class="btn" onclick="go(8)">One Last Message ❤️</button>
+</section>
+
+<section class="page" id="p8">
+<div class="emoji">💖</div>
+<h2>Thank You, Ma'am!</h2>
+<div class="card">
+<p>Thank you for being such a wonderful part of my academy memories.</p><br>
+<p>Thank you for every reply, every smile, every kind word and every little moment that made those days special.</p><br>
+<p>I genuinely feel lucky to have had a teacher like you.</p><br>
+<h3 class="gold">Some memories never need a photograph. They simply stay in the heart. ❤️</h3><br>
+<p>With lots of respect and best wishes,</p>
+<h3 class="pink">Your Favourite Student! 😂❤️</h3>
+</div>
+<button class="btn" onclick="celebrate()">One More Firework! 🎆</button>
+</section>
+
+<div class="nav">
+<button onclick="go(1)">⌂ Home</button>
+<button onclick="prev()">← Back</button>
+<span id="counter">1 / 8</span>
+<button onclick="next()">Next →</button>
+</div>
+
+<script>
+let current=1;
+function go(n){
+document.getElementById('p'+current).classList.remove('active');
+current=n;
+document.getElementById('p'+current).classList.add('active');
+document.getElementById('counter').innerText=current+' / 8';
+window.scrollTo(0,0);
+if(n===7)celebrate();
+}
+function next(){if(current<8)go(current+1)}
+function prev(){if(current>1)go(current-1)}
+function openLetter(){
+let e=document.getElementById('env');
+e.classList.toggle('open');
+document.getElementById('envelopeText').innerText='A little appreciation for a wonderful teacher ❤️';
+if(e.classList.contains('open'))setTimeout(()=>go(3),1800);
+}
+for(let i=0;i<100;i++){
+let s=document.createElement('i');
+s.className='star';
+s.style.left=Math.random()*100+'%';
+s.style.top=Math.random()*100+'%';
+s.style.width=(Math.random()*3+1)+'px';
+s.style.height=s.style.width;
+s.style.animationDelay=Math.random()*3+'s';
+document.getElementById('stars').appendChild(s);
+}
+const symbols=['❤️','✨','🌸','💖','⭐','🦋','🌷'];
+function floatItem(){
+let x=document.createElement('span');
+x.className='floating';
+x.innerText=symbols[Math.floor(Math.random()*symbols.length)];
+x.style.left=Math.random()*100+'vw';
+x.style.fontSize=(15+Math.random()*20)+'px';
+x.style.animationDuration=(5+Math.random()*6)+'s';
+document.body.appendChild(x);
+setTimeout(()=>x.remove(),11000);
+}
+setInterval(floatItem,500);
+function celebrate(){
+for(let j=0;j<7;j++){
+setTimeout(()=>{
+let cx=Math.random()*innerWidth;
+let cy=100+Math.random()*innerHeight*.65;
+for(let i=0;i<32;i++){
+let f=document.createElement('span');
+f.className='firework';
+f.style.left=cx+'px';
+f.style.top=cy+'px';
+let a=i*Math.PI/16,d=50+Math.random()*110;
+f.style.setProperty('--x',Math.cos(a)*d+'px');
+f.style.setProperty('--y',Math.sin(a)*d+'px');
+document.body.appendChild(f);
+setTimeout(()=>f.remove(),1600);
+}
+},j*300);
+}
+}
+setInterval(()=>{if(Math.random()>.45)celebrate()},9000);
+</script>
+</body>
+</html>
